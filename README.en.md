@@ -11,7 +11,7 @@ MaccyLoop is an independent macOS clipboard manager based on [Maccy](https://git
 
 ## Getting started
 
-1. Unzip the archive if needed and move `MaccyLoop.app` to Applications. To build from source, open `MaccyLoop.xcodeproj` and select the `MaccyLoop` scheme or follow the [build guide](MACCYLOOP.md#build).
+1. Download the universal DMG for Apple silicon and Intel Macs from [GitHub Releases](https://github.com/FangYuan33/MaccyLoop/releases). Open it and drag `MaccyLoop.app` to Applications. The v0.2.3 preview is ad hoc signed and has not been notarized by Apple. macOS may block the first launch. Verify the SHA-256 checksum on the release page before opening the app. To build from source, open `MaccyLoop.xcodeproj` and select the `MaccyLoop` scheme or follow the [build guide](MACCYLOOP.md#build).
 2. Click the menu bar icon and press `⌘,` in the history panel to open Preferences. Holding, cycling and automatic paste require system permission. Under **System Settings → Privacy & Security**, check **Device Control & Data Access** or **Accessibility**. Verify the app path before granting access.
 3. **Hold ⌘V** is the fixed opening gesture. Background cycling is off by default. To enable it, choose **General → Behavior → Cycle history with ⌘V**.
 

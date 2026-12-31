@@ -11,7 +11,7 @@ MaccyLoop 是基于 [Maccy](https://github.com/p0deje/Maccy) 独立开发的 mac
 
 ## 开始使用
 
-1. 将 `MaccyLoop.app` 放入“应用程序”目录。若使用 ZIP 包，请先解压。自行编译时，打开 `MaccyLoop.xcodeproj`，选择 `MaccyLoop` 方案，或按[构建指南](MACCYLOOP.md#build)操作。
+1. 在 [GitHub Releases](https://github.com/FangYuan33/MaccyLoop/releases) 下载适用于 Apple 芯片和 Intel Mac 的通用版 DMG，打开后将 `MaccyLoop.app` 拖入“应用程序”。v0.2.3 体验版使用临时签名，未经 Apple 公证，首次打开时 macOS 可能拦截。请先核对发布页的 SHA-256 校验值。自行编译时，打开 `MaccyLoop.xcodeproj`，选择 `MaccyLoop` 方案，或按[构建指南](MACCYLOOP.md#build)操作。
 2. 启动后点击菜单栏图标，在历史面板中按 `⌘,` 打开偏好设置。长按、循环粘贴和自动粘贴需要系统授权。在“系统设置 → 隐私与安全”中找到“设备控制和数据访问”或“辅助功能”，核对应用路径后再授权。
 3. **长按 ⌘V 是固定的打开方式**。面板外的循环选择默认关闭。要启用它，在“通用 → 行为”中勾选“用 ⌘V 循环选择剪贴板历史”。
 
