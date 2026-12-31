@@ -33,7 +33,7 @@ nonisolated extension Defaults.Keys {
   static let highlightMatch = Key<HighlightMatch>("highlightMatch", default: .bold, suite: preferencesSuite)
   static let ignoreAllAppsExceptListed = Key<Bool>("ignoreAllAppsExceptListed", default: false, suite: preferencesSuite)
   static let holdDelay = Key<Int>("holdDelay", default: HoldDelay.initial, suite: preferencesSuite)
-  static let loopPaste = Key<Bool>("loopPaste", default: false, suite: preferencesSuite)
+  static let loopPaste = Key<Bool>("loopPaste", default: LoopHotKey.defaultCycleEnabled, suite: preferencesSuite)
   static let ignoreEvents = Key<Bool>("ignoreEvents", default: false, suite: preferencesSuite)
   static let ignoreOnlyNextEvent = Key<Bool>("ignoreOnlyNextEvent", default: false, suite: preferencesSuite)
   static let ignoreRegexp = Key<[String]>("ignoreRegexp", default: [], suite: preferencesSuite)

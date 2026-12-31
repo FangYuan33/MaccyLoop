@@ -11,9 +11,9 @@ MaccyLoop is an independent macOS clipboard manager based on [Maccy](https://git
 
 ## Getting started
 
-1. Download the universal DMG for Apple silicon and Intel Macs from [GitHub Releases](https://github.com/FangYuan33/MaccyLoop/releases). Open it and drag `MaccyLoop.app` to Applications. The v0.2.3 preview is ad hoc signed and has not been notarized by Apple. macOS may block the first launch. Verify the SHA-256 checksum on the release page before opening the app. To build from source, open `MaccyLoop.xcodeproj` and select the `MaccyLoop` scheme or follow the [build guide](MACCYLOOP.md#build).
+1. Download the universal DMG for Apple silicon and Intel Macs from [GitHub Releases](https://github.com/FangYuan33/MaccyLoop/releases). Open it and drag `MaccyLoop.app` to Applications. The v0.2.4 preview is ad hoc signed and has not been notarized by Apple. macOS may block the first launch. Verify the SHA-256 checksum on the release page before opening the app. To build from source, open `MaccyLoop.xcodeproj` and select the `MaccyLoop` scheme or follow the [build guide](MACCYLOOP.md#build).
 2. Click the menu bar icon and press `⌘,` in the history panel to open Preferences. Holding, cycling and automatic paste require system permission. Under **System Settings → Privacy & Security**, check **Device Control & Data Access** or **Accessibility**. Verify the app path before granting access.
-3. **Hold ⌘V** is the fixed opening gesture. Background cycling is off by default. To enable it, choose **General → Behavior → Cycle history with ⌘V**.
+3. **Hold ⌘V** is the fixed opening gesture. Starting with v0.2.4, background cycling is on by default. Upgrades preserve saved preferences. To disable it, uncheck **General → Behavior → Cycle history with ⌘V**.
 
 The deployment target is macOS 14. The build guide targets Apple silicon. Local builds are ad hoc signed and not notarized. Updates are manual. Replacing the app may require authorizing the new build.
 
@@ -25,12 +25,12 @@ Hold **⌘V** to open history or click the menu bar icon. The opening gesture is
 
 | Cycle history | Tap ⌘V | Hold ⌘V |
 |---|---|---|
-| Off (default) | Paste once when either key is released. | Open history and release Command to paste the highlighted entry. |
-| On | Tap V to cycle, then release Command to paste once. | Hold any V press to open history at the current selection. |
+| Off | Paste once when either key is released. | Open history and release Command to paste the highlighted entry. |
+| On (default) | Tap V to cycle, then release Command to paste once. | Hold any V press to open history at the current selection. |
 
 ### Try cycling
 
-Enable cycling. Copy A, B and C in order, letting each appear in history. Hold Command and tap V twice. The second tap selects B without a floating preview. Release Command to paste B, tap V once more and release Command to paste A, or press Esc to cancel.
+Copy A, B and C in order, letting each appear in history. Hold Command and tap V twice. The second tap selects B without a floating preview. Release Command to paste B, tap V once more and release Command to paste A, or press Esc to cancel.
 
 Copy A, B and C again before each example. To see which entry you reached, keep Command down and hold the second V press to reveal B, or tap twice and hold the third press to reveal A. Release Command to paste once.
 

@@ -28,7 +28,7 @@ import Carbon.HIToolbox
 
 // Drive the actual tap handler without installing a global monitor or posting keystrokes.
 let hotKey = LoopHotKey.shared
-hotKey.cycleEnabled = true
+precondition(hotKey.cycleEnabled, "Cycling should be enabled by default")
 var destination: LoopHotKey.Target? = .init(pid: 7, changeCount: 10)
 let older = UUID()
 let oldest = UUID()

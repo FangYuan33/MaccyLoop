@@ -22,7 +22,8 @@ final class LoopHotKey {
     let changeCount: Int
   }
 
-  var cycleEnabled = false
+  nonisolated static let defaultCycleEnabled = true
+  var cycleEnabled = LoopHotKey.defaultCycleEnabled
   var openHistory: (Target, UUID?) -> Void = { _, _ in }
   var commandReleased: () -> Void = {}
   private var holdTimer: Timer?
