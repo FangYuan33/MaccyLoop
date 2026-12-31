@@ -1,0 +1,30 @@
+---
+name: 🐛 Bug report
+description: Report a reproducible issue with MaccyLoop
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the MaccyLoop README and existing issues first.
+        Use sample text only. Remove private data from screenshots and logs.
+  - type: input
+    attributes:
+      label: MaccyLoop version and macOS version
+      description: Include the build source and whether you recently replaced the app.
+      placeholder: MaccyLoop 0.1.3, macOS 27.0.1, local build
+  - type: textarea
+    attributes:
+      label: Relevant settings and applications
+      description: List the source and destination apps. For keyboard issues include the hold delay, cycling, automatic paste, plain text and system permission status.
+  - type: textarea
+    attributes:
+      label: Steps to reproduce
+      description: Include key order, hold duration and which key you released first. For formatting problems use a fenced code block with fictional data.
+      placeholder: |
+        1. Copy A, B and C, waiting for each entry.
+        2. Hold Command, tap V twice and release Command.
+  - type: textarea
+    attributes:
+      label: Expected and actual results
+      description: Mention whether the history panel or a selection preview appeared, and what was pasted.

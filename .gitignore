@@ -1,0 +1,37 @@
+# Xcode and local IDE state
+xcuserdata/
+*.xcuserstate
+MaccyLoop.xcodeproj/project.xcworkspace/xcshareddata/*
+!MaccyLoop.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/
+MaccyLoop.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/*
+!MaccyLoop.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved
+.idea/
+.DS_Store
+
+# Build, test and release artifacts
+/build/
+/.build/
+/DerivedData/
+/dist/
+*.app/
+*.dSYM/
+*.xcarchive/
+*.xcresult/
+*.log
+
+# Local clipboard stores and their sidecars
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+
+# Local signing material and environment overrides
+.env
+.env.*
+!.env.example
+*.p12
+*.p8
+*.key
+*.pem
+*.mobileprovision
+*.provisionprofile

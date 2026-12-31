@@ -1,0 +1,8 @@
+"Title" = "Advanced";
+"TurnOff" = "Pause recording";
+"TurnOffDescription" = "Pause recording and pass ⌘V through to the system. Resume after copying sensitive data.";
+"TurnOffViaMenuIconDescription" = "Option-click the menu bar icon to pause or resume. While recording, Option-Shift-click to skip only the next clipboard change.";
+"ClearHistoryOnQuit" = "Clear history on quit";
+"ClearHistoryOnQuitTooltip" = "Automatically remove all unpinned items before quitting the application.";
+"ClearSystemClipboard" = "Clear the system clipboard too";
+"ClearSystemClipboardTooltip" = "When enabled, clearing the history would also clear the current system clipboard.";

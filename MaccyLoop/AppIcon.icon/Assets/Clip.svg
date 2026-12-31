@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="clasp" x1=".5" y1="0" x2=".5" y2="1">
+      <stop stop-color="#b4fffa"/><stop offset=".5" stop-color="#51eced"/><stop offset="1" stop-color="#16b9ec"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#clasp)" fill-rule="evenodd" d="M460 164 C472 124 501 103 542 103 C583 103 612 124 624 164 H649 Q696 164 696 211 V237 Q696 278 655 278 H429 Q388 278 388 237 V211 Q388 164 435 164 Z M515 154a27 27 0 1 0 54 0a27 27 0 1 0 -54 0"/>
+</svg>

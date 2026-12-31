@@ -1,0 +1,27 @@
+"Title" = "General";
+"LaunchAtLogin" = "Launch at login";
+"Pin" = "Pin:";
+"PinTooltip" = "Shortcut key to pin history item.\nDefault: ⌥P.";
+"Delete" = "Delete:";
+"DeleteTooltip" = "Shortcut key to delete history item.\nDefault: ⌥⌫.";
+"ShowPreview" = "Preview:";
+"ShowPreviewTooltip" = "Show preview with additional information.\nDefault: ⌃Space.";
+"Behavior" = "Behavior:";
+"PasteAutomatically" = "Paste automatically";
+"PasteWithoutFormatting" = "Paste without formatting";
+"Modifiers" = "Hold a modifier when selecting an item in the history panel.\n• %@ copies.\n• %@ copies and pastes.\n• %@ pastes without formatting.";
+"Search" = "Search:";
+"Exact" = "Exact";
+"Fuzzy" = "Fuzzy";
+"Regex" = "Regular expressions";
+"Mixed" = "Mixed";
+"NotificationsAndSounds" = "Notifications and sounds 􀱁";
+
+"LoopPaste" = "Cycle history with ⌘V";
+"LoopPasteHelp" = "Keep Command down. Tap V twice to select the previous item, then tap again to cycle without an overlay. Release Command to paste or press Esc to cancel. A single tap pastes the current clipboard on Command release.";
+"LoopUnavailable" = "Could not enable ⌘V gestures. Allow MaccyLoop in System Settings → Privacy & Security → Device Control & Data Access (Accessibility on some versions). MaccyLoop retries after you dismiss this message.";
+"HoldToOpen" = "Hold ⌘V to open history";
+"HoldToOpenHelp" = "Hold any V press to open history. The first hold selects the first row. A hold while cycling retains the current selection. Keep Command down and tap V or hover to choose. Press Return, release Command or click an entry to paste and close. Press ⌘F or click search before release to keep the panel open. Esc cancels.";
+"HoldDelay" = "Hold delay:";
+"ResetHoldDelay" = "Reset";
+"HoldDelayHelp" = "Drag left for faster access or right to avoid accidental holds. Range 100–800 ms, default 200 ms. Applies on the next press.";

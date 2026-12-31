@@ -1,0 +1,8 @@
+"Title" = "高级";
+"TurnOff" = "暂停";
+"TurnOffDescription" = "暂停记录新内容，并将 ⌘V 交给系统处理。复制敏感信息后可恢复记录。";
+"TurnOffViaMenuIconDescription" = "按住 ⌥ 点击菜单栏图标可暂停或恢复记录。正常记录时，按住 ⌥⇧ 点击可仅忽略下一次剪贴板变化。";
+"ClearHistoryOnQuit" = "退出时清除历史记录";
+"ClearHistoryOnQuitTooltip" = "退出应用时仅保留已置顶的项目(其他历史记录将被抛弃)。";
+"ClearSystemClipboard" = "同时清除系统剪贴板";
+"ClearSystemClipboardTooltip" = "启用后，清除历史记录也会清除当前系统剪贴板。";
